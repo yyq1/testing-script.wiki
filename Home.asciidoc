@@ -1,0 +1,4 @@
+# testing-script项目目录介绍
+## config
+###----配置文件
+
