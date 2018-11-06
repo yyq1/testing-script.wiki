@@ -1,0 +1,17 @@
+# testing-script项目目录介绍
+## 1.配置文件
+###  config 
+## 2.封装的基类，用于项目中一些通用的方法
+### framework
+## 3.运行脚本后生成的日志文件
+### logs
+## 4.单独封装case的元素以及访问地址
+### pageobjects
+## 5.运行脚本后截图存放的文件
+### screenshots
+## 6.存放测试报告文件夹
+### test_report
+## 7.测试集
+### testsuits
+## 8.工具（浏览器加载驱动）
+### tools
